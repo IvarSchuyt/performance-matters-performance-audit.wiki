@@ -1,0 +1,1 @@
+Link: https://pagespeed.web.dev/analysis/https-www-ado20-nl/whrmygoidm?form_factor=mobile
