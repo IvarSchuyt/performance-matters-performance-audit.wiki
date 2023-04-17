@@ -1,22 +1,21 @@
 Link: https://pagespeed.web.dev/analysis/https-www-ado20-nl/whrmygoidm?form_factor=mobile
 
 Aanbevelingen:
-* Verwijder bronnen die de weergave blokkeren
-* Beperk niet-gebruikte Javascript
+* Verwijder bronnen die de weergave blokkeren (FCP, LCP)
+* Beperk niet-gebruikte Javascript (LCP)
 * Lever afbeeldingen in moderne indelingen.
 
 Diagnostische gegevens
-* Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen
-* De impact van code van derden beperken
-* Afbeeldingselementen hebben geen expliciete width en height
-* Vermijd een overmatig grote DOM
+* Zorg ervoor dat tekst zichtbaar blijft tijdens het laden van weblettertypen (FCP, LCP)
+* De impact van code van derden beperken (TBT)
+* Afbeeldingselementen hebben geen expliciete width en height (CLS)
+* Vermijd een overmatig grote DOM (TBT)
 
 Metrics
 * Largest Contentful Paint (LCP)
 
 Grootste weergave met content (LCP) geeft het tijdstip aan waarop de grootste tekst of afbeelding is weergegeven.
-Hier presteert de site het slechtst, het duurt maar liefst  7.4 seconden om 
-
+Hier presteert de site het slechtst, het duurt maar liefst 7.4 seconden om het grootste element van de site in te laden.
 
 * Cumulative Layout Shift (CLS)
 
@@ -29,5 +28,9 @@ Deze site presteert ook heel slecht op dit vlak; het duurt vier seconden tot er 
 
 * Speed Index (SI)
 
+Snelheidsindex laat zien hoe snel de content van een pagina zichtbaar is. Dus niet alleen ingeladen, maar ook echt zichtbaar. Op desktop presteert de site hier goed, terwijl het op mobiel een stuk slechter gaat.
+
 * Total Blocking Time (TBT)
+
+Som van alle perioden tussen eerste tekenbewerking met content (FCP) en Tijd tot interactief, als de taaklengte langer duurt dan 50 ms. Op dit punt presteert de site prima.
 
